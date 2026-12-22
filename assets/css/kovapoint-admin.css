@@ -1,0 +1,95 @@
+/* KovaPoint VTU Admin Styles */
+.toplevel_page_kovapoint-vtu .wp-menu-image img {
+    max-width: 20px;
+    max-height: 20px;
+    padding-top: 6px !important;
+    object-fit: contain;
+}
+
+body.kovapoint-admin-page #wpbody-content {
+    float: none !important;
+    padding-bottom: 32px !important;
+}
+
+body.kovapoint-admin-page #wpfooter {
+    position: static !important;
+    display: flow-root;
+    clear: both;
+    margin-top: 12px;
+}
+
+/* Homepage CMS */
+.kp-cms-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+}
+
+.kp-cms-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.kp-cms-head h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.kp-cms-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.kp-cms-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.kp-cms-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 4px;
+}
+
+.kp-cms-field input[type="text"],
+.kp-cms-field textarea {
+    width: 100%;
+}
+
+.kp-cms-row-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.kp-cms-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #475569;
+}
+
+@media (max-width: 782px) {
+    .kp-cms-grid,
+    .kp-cms-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
